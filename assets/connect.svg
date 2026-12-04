@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" aria-labelledby="c-title c-desc">
+  <title id="c-title">Connect with Sudarshan</title>
+  <desc id="c-desc">GitHub thoratsudarshan2004, Instagram sudarshan_4679, website thescaleupmedia.org, email thoratsudarshan2004@gmail.com. Clickable links are below this image.</desc>
+  <defs>
+    <pattern id="c-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2bd9ff" fill-opacity="0.10"/></pattern>
+    <linearGradient id="c-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2bd9ff"/><stop offset="0.55" stop-color="#2bd9ff" stop-opacity="0.15"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient>
+    <linearGradient id="c-mono" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2bd9ff"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient>
+    <radialGradient id="c-glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ff4f8b" stop-opacity="0.35"/><stop offset="1" stop-color="#0b0a17" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .c-sans{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
+    .c-mono{font-family:'Cascadia Code',Consolas,'SF Mono',Menlo,monospace}
+    .c-nudge{animation:c-nudge 1.6s ease-in-out infinite}
+    .c-n2{animation-delay:.2s}.c-n3{animation-delay:.4s}
+    .c-in{animation:c-in .8s cubic-bezier(.16,1,.3,1) both}
+    .c-d1{animation-delay:.15s}.c-d2{animation-delay:.3s}.c-d3{animation-delay:.45s}.c-d4{animation-delay:.6s}
+    .c-float{animation:c-float 6s ease-in-out infinite}
+    @keyframes c-nudge{0%,100%{transform:translateX(0);opacity:.35}50%{transform:translateX(10px);opacity:1}}
+    @keyframes c-in{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:translateX(0)}}
+    @keyframes c-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+
+  <rect width="1000" height="400" rx="28" fill="#0b0a17"/>
+  <rect width="1000" height="400" rx="28" fill="url(#c-dots)"/>
+  <rect x="1" y="1" width="998" height="398" rx="27" fill="none" stroke="url(#c-edge)" stroke-opacity="0.6"/>
+
+  <!-- character slot (monogram until right_pointing.png is added) -->
+  <g class="c-float">
+    <circle cx="180" cy="200" r="150" fill="url(#c-glow)"/>
+    <circle cx="180" cy="200" r="96" fill="#14122a" stroke="url(#c-mono)" stroke-width="3"/>
+    <text x="180" y="226" text-anchor="middle" class="c-sans" font-size="76" font-weight="900" fill="#f3f1ea" letter-spacing="-3">ST</text>
+  </g>
+  <text x="180" y="350" text-anchor="middle" class="c-mono" font-size="13" fill="#2bd9ff" letter-spacing="3">05 / SAY HELLO</text>
+
+  <!-- nudging arrows -->
+  <g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path class="c-nudge" d="M318 182 l18 18 l-18 18" stroke="#2bd9ff"/>
+    <path class="c-nudge c-n2" d="M342 182 l18 18 l-18 18" stroke="#8fa0ff"/>
+    <path class="c-nudge c-n3" d="M366 182 l18 18 l-18 18" stroke="#ff4f8b"/>
+  </g>
+
+  <!-- social cards -->
+  <g class="c-sans">
+    <g class="c-in c-d1">
+      <rect x="430" y="44" width="520" height="68" rx="18" fill="#14122a" stroke="#f3f1ea" stroke-opacity="0.18"/>
+      <g transform="translate(452 62) scale(1.33)" fill="#f3f1ea"><path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.1.82-.26.82-.58v-2.2c-3.34.72-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.21.69.82.57A12 12 0 0 0 12 .5Z"/></g>
+      <text x="508" y="74" font-size="13" fill="#a9a8c4">GitHub</text>
+      <text x="508" y="96" font-size="19" font-weight="700" fill="#f3f1ea">thoratsudarshan2004</text>
+    </g>
+    <g class="c-in c-d2">
+      <rect x="430" y="128" width="520" height="68" rx="18" fill="#14122a" stroke="#ff4f8b" stroke-opacity="0.35"/>
+      <g transform="translate(452 146) scale(1.33)" fill="none" stroke="#ff4f8b" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="#ff4f8b" stroke="none"/></g>
+      <text x="508" y="158" font-size="13" fill="#a9a8c4">Instagram</text>
+      <text x="508" y="180" font-size="19" font-weight="700" fill="#f3f1ea">@sudarshan_4679</text>
+    </g>
+    <g class="c-in c-d3">
+      <rect x="430" y="212" width="520" height="68" rx="18" fill="#14122a" stroke="#2bd9ff" stroke-opacity="0.35"/>
+      <g transform="translate(452 230) scale(1.33)" fill="none" stroke="#2bd9ff" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c3 3 3 16 0 19M12 2.5c-3 3-3 16 0 19"/></g>
+      <text x="508" y="242" font-size="13" fill="#a9a8c4">Portfolio</text>
+      <text x="508" y="264" font-size="19" font-weight="700" fill="#f3f1ea">thescaleupmedia.org</text>
+    </g>
+    <g class="c-in c-d4">
+      <rect x="430" y="296" width="520" height="68" rx="18" fill="#14122a" stroke="#cfa8ff" stroke-opacity="0.35"/>
+      <g transform="translate(452 314) scale(1.33)" fill="none" stroke="#cfa8ff" stroke-width="1.8"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></g>
+      <text x="508" y="326" font-size="13" fill="#a9a8c4">Email</text>
+      <text x="508" y="348" font-size="19" font-weight="700" fill="#f3f1ea">thoratsudarshan2004@gmail.com</text>
+    </g>
+  </g>
+</svg>

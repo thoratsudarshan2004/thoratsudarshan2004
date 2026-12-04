@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-labelledby="i-title i-desc">
+  <title id="i-title">Developer ID card</title>
+  <desc id="i-desc">Sudarshan Thorat, Developer and Automation Builder, Nashik. GitHub since July 2026, 12 repositories (5 public), 6 programming languages, 1 client project. Data as of 4 December 2026.</desc>
+  <defs>
+    <pattern id="i-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2bd9ff" fill-opacity="0.10"/></pattern>
+    <linearGradient id="i-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2bd9ff"/><stop offset="0.55" stop-color="#2bd9ff" stop-opacity="0.15"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient>
+    <linearGradient id="i-strap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4f8b" stop-opacity="0.2"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient>
+    <linearGradient id="i-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9edf5"/><stop offset="0.5" stop-color="#8a93a6"/><stop offset="1" stop-color="#d4d9e3"/></linearGradient>
+    <linearGradient id="i-card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1834"/><stop offset="1" stop-color="#100e22"/></linearGradient>
+    <linearGradient id="i-mono" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2bd9ff"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient>
+    <linearGradient id="i-foil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#bff3ff" stop-opacity="0.22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="i-cardclip"><rect x="170" y="150" width="260" height="340" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .i-sans{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
+    .i-mono{font-family:'Cascadia Code',Consolas,'SF Mono',Menlo,monospace}
+    .i-drop{transform-origin:300px 0px;animation:i-drop 3.2s cubic-bezier(.2,.7,.3,1) both}
+    .i-swing{transform-origin:300px 0px;animation:i-swing 5s ease-in-out 3.2s infinite both}
+    .i-foil{animation:i-foil 4.5s ease-in-out 1.5s infinite both}
+    .i-in{animation:i-in .8s cubic-bezier(.16,1,.3,1) both}
+    .i-d1{animation-delay:.6s}.i-d2{animation-delay:.8s}.i-d3{animation-delay:1s}.i-d4{animation-delay:1.2s}
+    @keyframes i-drop{
+      0%{transform:translateY(-520px) rotate(0deg)}
+      22%{transform:translateY(0) rotate(9deg)}
+      40%{transform:translateY(0) rotate(-6deg)}
+      56%{transform:translateY(0) rotate(4deg)}
+      70%{transform:translateY(0) rotate(-2.5deg)}
+      84%{transform:translateY(0) rotate(1.7deg)}
+      100%{transform:translateY(0) rotate(0deg)}
+    }
+    @keyframes i-swing{0%,100%{transform:rotate(0deg)}25%{transform:rotate(1.7deg)}75%{transform:rotate(-1.7deg)}}
+    @keyframes i-foil{0%{transform:translateX(-320px)}60%,100%{transform:translateX(320px)}}
+    @keyframes i-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+
+  <rect width="1000" height="520" rx="28" fill="#0b0a17"/>
+  <rect width="1000" height="520" rx="28" fill="url(#i-dots)"/>
+  <rect x="1" y="1" width="998" height="518" rx="27" fill="none" stroke="url(#i-edge)" stroke-opacity="0.6"/>
+
+  <!-- lanyard + card -->
+  <g class="i-drop"><g class="i-swing">
+    <path d="M262 0 L292 112 M338 0 L308 112" stroke="url(#i-strap)" stroke-width="14" stroke-linecap="round"/>
+    <rect x="284" y="104" width="32" height="26" rx="6" fill="url(#i-metal)"/>
+    <rect x="294" y="128" width="12" height="26" rx="4" fill="none" stroke="url(#i-metal)" stroke-width="4"/>
+    <rect x="170" y="150" width="260" height="340" rx="20" fill="url(#i-card)"/>
+    <g clip-path="url(#i-cardclip)">
+      <rect x="170" y="150" width="260" height="56" fill="#ff4f8b"/>
+      <text x="190" y="184" class="i-mono" font-size="13" font-weight="700" fill="#0b0a17" letter-spacing="3">DEVELOPER · ID</text>
+      <rect x="268" y="160" width="64" height="10" rx="5" fill="#0b0a17" fill-opacity="0.35"/>
+      <circle cx="300" cy="270" r="50" fill="#14122a" stroke="url(#i-mono)" stroke-width="3"/>
+      <text x="300" y="288" text-anchor="middle" class="i-sans" font-size="46" font-weight="900" fill="#f3f1ea" letter-spacing="-2">ST</text>
+      <text x="300" y="354" text-anchor="middle" class="i-sans" font-size="24" font-weight="900" fill="#f3f1ea">Sudarshan Thorat</text>
+      <text x="300" y="378" text-anchor="middle" class="i-sans" font-size="14" fill="#2bd9ff">Developer &amp; Automation Builder</text>
+      <text x="300" y="400" text-anchor="middle" class="i-mono" font-size="12" fill="#a9a8c4">NASHIK · MH · IN</text>
+      <g fill="#f3f1ea">
+        <rect x="200" y="420" width="3" height="40"/><rect x="206" y="420" width="1.5" height="40"/><rect x="211" y="420" width="4" height="40"/><rect x="219" y="420" width="2" height="40"/>
+        <rect x="224" y="420" width="1.5" height="40"/><rect x="229" y="420" width="5" height="40"/><rect x="237" y="420" width="2" height="40"/><rect x="242" y="420" width="3" height="40"/>
+        <rect x="249" y="420" width="1.5" height="40"/><rect x="254" y="420" width="4" height="40"/><rect x="261" y="420" width="2" height="40"/><rect x="267" y="420" width="3" height="40"/>
+        <rect x="273" y="420" width="1.5" height="40"/><rect x="278" y="420" width="5" height="40"/><rect x="286" y="420" width="2" height="40"/><rect x="291" y="420" width="1.5" height="40"/>
+        <rect x="296" y="420" width="4" height="40"/><rect x="303" y="420" width="2" height="40"/><rect x="309" y="420" width="3" height="40"/><rect x="315" y="420" width="1.5" height="40"/>
+        <rect x="320" y="420" width="5" height="40"/><rect x="328" y="420" width="2" height="40"/><rect x="333" y="420" width="3" height="40"/><rect x="339" y="420" width="1.5" height="40"/>
+        <rect x="344" y="420" width="4" height="40"/><rect x="351" y="420" width="2" height="40"/><rect x="356" y="420" width="1.5" height="40"/><rect x="361" y="420" width="5" height="40"/>
+        <rect x="369" y="420" width="2" height="40"/><rect x="374" y="420" width="3" height="40"/><rect x="380" y="420" width="1.5" height="40"/><rect x="385" y="420" width="4" height="40"/>
+        <rect x="392" y="420" width="2" height="40"/><rect x="397" y="420" width="3" height="40"/>
+      </g>
+      <text x="300" y="477" text-anchor="middle" class="i-mono" font-size="10" fill="#a9a8c4" letter-spacing="2">GH/THORATSUDARSHAN2004</text>
+      <g transform="skewX(-18)"><rect class="i-foil" x="210" y="150" width="140" height="340" fill="url(#i-foil)"/></g>
+    </g>
+    <rect x="170" y="150" width="260" height="340" rx="20" fill="none" stroke="url(#i-edge)" stroke-width="1.5"/>
+  </g></g>
+
+  <!-- verified stats -->
+  <text x="520" y="78" class="i-mono" font-size="14" fill="#2bd9ff" letter-spacing="3">04 / ON RECORD</text>
+  <text x="520" y="116" class="i-sans" font-size="30" font-weight="900" fill="#f3f1ea" letter-spacing="-1">Shipping since 2026.</text>
+  <g class="i-sans">
+    <g class="i-in i-d1">
+      <rect x="520" y="146" width="200" height="110" rx="18" fill="#14122a" stroke="#2bd9ff" stroke-opacity="0.35"/>
+      <text x="542" y="206" font-size="44" font-weight="900" fill="#f3f1ea">12</text>
+      <text x="542" y="236" font-size="14" fill="#a9a8c4">repositories · 5 public</text>
+    </g>
+    <g class="i-in i-d2">
+      <rect x="736" y="146" width="200" height="110" rx="18" fill="#14122a" stroke="#ff4f8b" stroke-opacity="0.35"/>
+      <text x="758" y="206" font-size="44" font-weight="900" fill="#f3f1ea">6</text>
+      <text x="758" y="236" font-size="14" fill="#a9a8c4">programming languages</text>
+    </g>
+    <g class="i-in i-d3">
+      <rect x="520" y="272" width="200" height="110" rx="18" fill="#14122a" stroke="#cfa8ff" stroke-opacity="0.35"/>
+      <text x="542" y="332" font-size="40" font-weight="900" fill="#f3f1ea">Jul '26</text>
+      <text x="542" y="362" font-size="14" fill="#a9a8c4">on GitHub since</text>
+    </g>
+    <g class="i-in i-d4">
+      <rect x="736" y="272" width="200" height="110" rx="18" fill="#14122a" stroke="#3ddc97" stroke-opacity="0.35"/>
+      <text x="758" y="332" font-size="40" font-weight="900" fill="#f3f1ea">1</text>
+      <text x="758" y="362" font-size="14" fill="#a9a8c4">client project shipped</text>
+    </g>
+  </g>
+  <text x="520" y="420" class="i-mono" font-size="12" fill="#6f6d8c">SOURCE: GITHUB API · AS OF 04 DEC 2026</text>
+</svg>
